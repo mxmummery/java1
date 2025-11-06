@@ -1,0 +1,10 @@
+Games Played: 4
+Wins: 3
+Streak: 3
+Win %: 75.0
+1 Guess: 2
+2 Guesses: 0
+3 Guesses: 0
+4 Guesses: 0
+5 Guesses: 1
+6 Guesses: 0
